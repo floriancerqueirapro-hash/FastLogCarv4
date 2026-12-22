@@ -1,0 +1,19 @@
+FastLogCar — application de log moteur & telemetrie
+
+CE QU'IL Y A DANS CETTE VERSION :
+- Ecran de lancement avec le visuel FastLogCar + signature by.FastRepCar
+- Tableau de bord : choix des valeurs suivies, affichage chiffres ou compteurs
+- Ecran POWER : deux cadrans (ch et Nm) avec valeur numerique au centre
+  + saisie du couple max releve au banc et de son regime
+- Diagnostic : lecture des codes defaut, traduction francaise, effacement
+- Adaptations lambda STFT/LTFT pour le suivi E85
+- Log CSV + envoi par email
+- Trois carburants : essence, E85, diesel
+
+IMPORTANT :
+Nm et ch sont des ESTIMATIONS (charge x courbe de couple), pas des mesures.
+Courbe par defaut : M54B30. Bouton "Releve banc" dans l'ecran Power.
+
+NON INCLUS :
+- Pop and bang : ne se commande pas par PID OBD, seulement par flash de carto.
+- Options de confort, ABS, airbag : pas accessibles avec un ELM327.
