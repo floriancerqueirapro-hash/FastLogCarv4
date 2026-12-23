@@ -112,9 +112,10 @@ object TorqueModel {
         val r2 = (rpmMax * 1.22).coerceAtMost(7000.0)
         val r3 = (rpmMax * 1.55).coerceAtMost(7200.0)
         curve = mutableListOf(
-            r0.toInt().toDouble() to nmMax * 0.45,
-            (r0 * 1.4).toInt().toDouble() to nmMax * 0.72,
-            (r0 * 1.9).toInt().toDouble() to nmMax * 0.90,
+            r0 to nmMax * 0.45,
+            (r0 * 1.4) to nmMax * 0.72,
+            (r0 * 1.9) to nmMax * 0.90,
+
             r1 to nmMax,
             r2 to nmMax * 0.93,
             r3 to nmMax * 0.78
