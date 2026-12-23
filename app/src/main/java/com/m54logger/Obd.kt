@@ -97,9 +97,10 @@ object Conso {
 object TorqueModel {
 
     /** Courbe d'origine : M54B30 (BMW 330i E46). */
-    val BASE = mutableListOf(
-        1000 to 220.0, 1500 to 260.0, 2000 to 285.0, 3000 to 295.0, 3500 to 300.0,
-        4500 to 300.0, 5500 to 285.0, 6000 to 270.0, 6500 to 245.0
+      val BASE = listOf(
+        1000.0 to 220.0, 1500.0 to 260.0, 2000.0 to 285.0, 3000.0 to 295.0,
+        3500.0 to 300.0, 4500.0 to 300.0, 5500.0 to 285.0, 6000.0 to 270.0,
+        6500.0 to 245.0
     )
     var curve = BASE.toMutableList()
 
